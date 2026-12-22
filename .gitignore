@@ -5,3 +5,4 @@ node_modules
 agent/config.json
 agent/work
 agent/agent.log
+.env.local
