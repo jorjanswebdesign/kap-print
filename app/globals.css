@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body { @apply bg-slate-100 text-[#10264a]; }
+.card { @apply rounded-2xl bg-white p-4 space-y-3; }
+.field { @apply w-full rounded-xl border border-slate-300 bg-white p-3 text-base; }
+.btn { @apply w-full rounded-xl bg-teal-700 p-4 text-lg font-bold text-white disabled:opacity-40; }
+.pick { @apply flex-1 rounded-xl border-2 border-slate-200 p-3 font-semibold aria-pressed:border-teal-700 aria-pressed:bg-teal-50; }
+main:has(.wide) { max-width: 72rem; }
+@media (max-width: 800px) {
+  .jobs, .jobs tbody, .jobs tr, .jobs td { display: block; }
+  .jobs thead { display: none; }
+  .jobs td[data-l]::before { content: attr(data-l) ": "; color: #64748b; }
+}

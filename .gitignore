@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*
+!.env.example
+agent/config.json
+agent/work
+agent/agent.log

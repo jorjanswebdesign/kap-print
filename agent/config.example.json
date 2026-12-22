@@ -1,0 +1,10 @@
+{
+  "serverUrl": "https://YOUR-APP.vercel.app",
+  "shopSlug": "kapten-print",
+  "token": "PASTE_TOKEN_FROM_SETTINGS",
+  "printerName": "EPSON L120 Series",
+  "sumatraPath": "C:\\KaptenPrint\\SumatraPDF.exe",
+  "libreOfficePath": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+  "longPaper": "paperkind=14",
+  "dryRun": true
+}
